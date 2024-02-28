@@ -1,5 +1,4 @@
 // The projects scss file, here you will find every item in the projects element.
-
 #projects {
   position: relative;
 
@@ -31,31 +30,52 @@
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
-  margin: 6rem 0;
+  margin: 4rem auto;
   @include transition3s;
   cursor: pointer;
   position: relative;
-  // border: solid gray 1px;
-  height: 30vh;
+  border-top: solid gray 1px;
+  height: 40vh;
+  width: 90%;
+  // border: solid red 1px;
+  padding: 1rem 0 .3rem 0;
   
   .title {
-    position: absolute;
+    // position: absolute;
     display: flex;
     font-size: 2.7rem;
-    width: 95%;
+    width: 100%;
+    // border: solid purple 1px;
     justify-content: space-between;
-    // border: solid red;
-    top:40px;
-    z-index: -1;
+    // top:40px;
+    // color: #33a3f1;
+    // background: rgba(51,163,175,0.8);
+    background: #33a3fa;
+    // background: url("../assets/bulongo.jpg");
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    background-size: cover;
+    position: relative;
+  }
+
+  .titleBackground {
+    position: absolute;
+    display: block;
+    width: 100%;
+    height: 3.5rem;
+    // z-index: -1;
+    // background: green;
+    // background: rgba(51,163,175,1);
   }
 
   p {
     text-align: center;
-    position: absolute;
-    font-size: 1.5rem;
+    // position: absolute;
+    font-size: 1rem;
     font-weight: 600;
-    bottom: 20px;
     z-index: -1;
+    // border: solid green 1px;
   }
 
   &:hover {
@@ -63,9 +83,17 @@
   }
 }
 
+.imageDiv {
+  // background: green;
+  width: 95%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  object-fit: fill;
+}
+
 .image {
   width: 95%;
-  top: 15%;
-  height: 230px;
-  position: absolute;
+  height: 13rem;
+  // position: absolute;
 }

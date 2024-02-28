@@ -1,0 +1,45 @@
+.footer {
+  background: rgba(34,34,34,0.8);
+  height: 25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.socials {
+    width: 65%;
+    display: flex;
+    justify-content: space-around;
+    margin: 0 auto;
+    padding: 1rem;
+    // border: solid red;
+    // border: solid red;
+    // width: 120%;
+    // margin-right: 250px;
+  }
+
+  // .socials li {
+  //   @include sideScrolling;
+  //   // margin-left: 2rem;
+  // }
+
+  @for $i from 1 through 4 {
+    .socials li:nth-child(#{$i}) {
+      transition-delay: ($i * 0.1s) + 0.5s;
+      // border: solid red;
+      // @include sideScrolling;
+      @include transition7s;
+    }
+  }
+
+  .fa-brands {
+    font-size: 2rem;
+    cursor: pointer;
+    @include transition3s;
+    color: #bbb;
+
+    &:hover {
+      transform: scale(1.2);
+  }
+}
